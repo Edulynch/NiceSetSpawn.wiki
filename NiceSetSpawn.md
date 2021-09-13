@@ -1,5 +1,3 @@
-# NiceSetSpawn
-
 ## Last Build Status:
  - Main: [![Main CI/CD](https://github.com/Edulynch/NiceSetSpawn/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/Edulynch/NiceSetSpawn/actions/workflows/main.yml)
  - Developer: [![Developer CI/CD](https://github.com/Edulynch/NiceSetSpawn/actions/workflows/developer.yml/badge.svg?branch=developer)](https://github.com/Edulynch/NiceSetSpawn/actions/workflows/developer.yml)

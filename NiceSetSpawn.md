@@ -64,7 +64,7 @@ https://discord.gg/fUhdvyTE
  - Request by Issues
 
 ## pom.xml
-#### (Replace outputDirectory tag with yours)
+(Replace outputDirectory tag with yours)
 ```xml
 <plugin>
     <groupId>org.apache.maven.plugins</groupId>
